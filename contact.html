@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ติดต่อ | ภัทรา วงศ์สุวรรณ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Thai',system-ui,sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800" data-page="contact.html">
+  <div id="site-header"></div>
+
+  <main class="max-w-6xl mx-auto px-4 pt-12">
+    <h1 class="text-3xl md:text-4xl font-bold text-blue-950">ติดต่อ</h1>
+    <p class="mt-2 text-slate-600">ยินดีตอบทุกคำถามเกี่ยวกับผลงานและประวัติของฉัน</p>
+
+    <div class="mt-10 grid gap-8 md:grid-cols-2">
+      <!-- ช่องทางติดต่อ -->
+      <section class="bg-white rounded-2xl p-6 shadow-sm">
+        <h2 class="text-xl font-bold text-blue-900">ช่องทางการติดต่อ</h2>
+        <ul class="mt-5 space-y-4">
+          <li class="flex gap-4"><span class="text-2xl" aria-hidden="true">✉️</span><div><p class="text-sm text-slate-500">อีเมล</p><a class="font-medium hover:underline" href="mailto:pattara.sample@email.com">pattara.sample@email.com</a></div></li>
+          <li class="flex gap-4"><span class="text-2xl" aria-hidden="true">📞</span><div><p class="text-sm text-slate-500">เบอร์โทรศัพท์</p><a class="font-medium hover:underline" href="tel:0812345678">081-234-5678</a></div></li>
+          <li class="flex gap-4"><span class="text-2xl" aria-hidden="true">💬</span><div><p class="text-sm text-slate-500">Line</p><p class="font-medium">@pattara.sample</p></div></li>
+          <li class="flex gap-4"><span class="text-2xl" aria-hidden="true">📷</span><div><p class="text-sm text-slate-500">Instagram</p><a class="font-medium hover:underline" href="#">@pattara.sample</a></div></li>
+        </ul>
+
+        <div class="mt-8 flex items-center gap-4">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png (รูปตัวอย่างนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash) -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~pattara.sample"
+               alt="QR Code Line" class="aspect-square w-32 object-cover rounded-xl border border-slate-200">
+          <p class="text-sm text-slate-600">สแกนเพื่อเพิ่มเพื่อนทาง Line</p>
+        </div>
+      </section>
+
+      <!-- ฟอร์มส่งข้อความ -->
+      <section class="bg-white rounded-2xl p-6 shadow-sm">
+        <h2 class="text-xl font-bold text-blue-900">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="mt-5 space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-medium mb-1">ชื่อ</label>
+            <input id="name" name="name" type="text" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-800">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium mb-1">อีเมล</label>
+            <input id="email" name="email" type="email" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-800">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium mb-1">ข้อความ</label>
+            <textarea id="message" name="message" rows="5" required class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-800"></textarea>
+          </div>
+          <button type="submit" class="w-full rounded-xl bg-blue-900 text-white font-medium py-3 hover:bg-blue-800">ส่งข้อความ</button>
+          <p id="formOk" class="hidden rounded-lg bg-green-50 text-green-800 px-4 py-3 text-sm" role="status">ส่งข้อความแล้ว ขอบคุณที่ติดต่อมา ฉันจะตอบกลับโดยเร็วที่สุด</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script>
+    // ฟอร์มตัวอย่าง: แสดงข้อความตอบรับในหน้าเว็บ (ยังไม่ส่งข้อมูลไปที่ใด)
+    // หากต้องการให้ส่งอีเมลจริง ให้ใช้บริการอย่าง Formspree แล้วตั้งค่า action ของฟอร์ม
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      document.getElementById('formOk').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ผลงานและโครงงาน | ภัทรา วงศ์สุวรรณ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Thai',system-ui,sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800" data-page="projects.html">
+  <div id="site-header"></div>
+
+  <main class="max-w-6xl mx-auto px-4 pt-12">
+    <h1 class="text-3xl md:text-4xl font-bold text-blue-950">ผลงานและโครงงาน</h1>
+    <p class="mt-2 text-slate-600">เลือกหมวดหมู่เพื่อกรองผลงาน และกด “ดูรายละเอียด” เพื่อดูข้อมูลเพิ่มเติม</p>
+
+    <!-- ปุ่มกรองหมวดหมู่ -->
+    <div class="mt-8 flex flex-wrap gap-2" id="filters">
+      <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-sm font-medium border">ทั้งหมด</button>
+      <button data-filter="academic" class="filter-btn px-4 py-2 rounded-full text-sm font-medium border">วิชาการ</button>
+      <button data-filter="creative" class="filter-btn px-4 py-2 rounded-full text-sm font-medium border">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <!-- Grid Card -->
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" id="grid">
+
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col" data-cat="academic" data-label="วิชาการ"
+        data-title="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม"
+        data-desc="ทดลองสกัดสารจากเปลือกส้มเพื่อใช้แทนน้ำยาล้างจานเคมี เปรียบเทียบประสิทธิภาพการกำจัดคราบมันกับผลิตภัณฑ์ในท้องตลาด 3 ยี่ห้อ ผลการทดลองพบว่าสูตรของเราขจัดคราบได้ใกล้เคียงกันและปลอดภัยต่อผิวมือมากกว่า ได้รับรางวัลชมเชยจากงานวันวิทยาศาสตร์ระดับเขตพื้นที่ ปี 2568">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project-1.jpg -->
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-blue-800 bg-blue-50 rounded-full px-3 py-1 self-start">วิชาการ</span>
+          <h3 class="mt-3 font-bold text-blue-950">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3>
+          <p class="mt-2 text-sm text-slate-600 flex-1">สกัดสารจากเปลือกส้มเพื่อลดการใช้สารเคมีในครัวเรือน</p>
+          <button class="detail-btn mt-4 self-start text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 rounded-lg px-4 py-2">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col" data-cat="academic" data-label="วิชาการ"
+        data-title="แอปฝึกคณิตศาสตร์สำหรับน้อง ม.ต้น"
+        data-desc="เว็บแอปที่สุ่มโจทย์คณิตศาสตร์ตามระดับความยาก แสดงเฉลยทีละขั้นตอน และบันทึกคะแนนสะสม พัฒนาด้วย HTML, CSS และ JavaScript ทดลองใช้กับนักเรียน ม.2 จำนวน 20 คน เป็นเวลา 1 เดือน พบว่าคะแนนเฉลี่ยในการทดสอบหลังเรียนเพิ่มขึ้นจากเดิมประมาณ 15%">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project-2.jpg -->
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันฝึกคณิตศาสตร์" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-blue-800 bg-blue-50 rounded-full px-3 py-1 self-start">วิชาการ</span>
+          <h3 class="mt-3 font-bold text-blue-950">แอปฝึกคณิตศาสตร์สำหรับน้อง ม.ต้น</h3>
+          <p class="mt-2 text-sm text-slate-600 flex-1">เว็บแอปสุ่มโจทย์พร้อมเฉลยทีละขั้นตอน</p>
+          <button class="detail-btn mt-4 self-start text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 rounded-lg px-4 py-2">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col" data-cat="creative" data-label="กิจกรรม/สร้างสรรค์"
+        data-title="โครงการอาสาปลูกป่าชายเลน"
+        data-desc="เป็นแกนนำจัดกิจกรรมจิตอาสาร่วมกับชุมชนริมทะเล ประสานงานเพื่อน ๆ 40 คน ปลูกต้นโกงกางรวม 300 ต้น พร้อมจัดบูธให้ความรู้เรื่องระบบนิเวศป่าชายเลนแก่เด็กในชุมชน ได้ฝึกการวางแผน การแบ่งงาน และการสื่อสารกับผู้คนหลากหลายวัย">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project-3.jpg -->
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสา" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-amber-800 bg-amber-50 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-bold text-blue-950">โครงการอาสาปลูกป่าชายเลน</h3>
+          <p class="mt-2 text-sm text-slate-600 flex-1">แกนนำจิตอาสาปลูกต้นโกงกาง 300 ต้นร่วมกับชุมชน</p>
+          <button class="detail-btn mt-4 self-start text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 rounded-lg px-4 py-2">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col" data-cat="creative" data-label="กิจกรรม/สร้างสรรค์"
+        data-title="โปสเตอร์รณรงค์ลดขยะพลาสติก"
+        data-desc="ออกแบบชุดโปสเตอร์ 3 แบบเพื่อรณรงค์ให้นักเรียนพกแก้วน้ำส่วนตัว ใช้โปรแกรม Canva ร่วมกับภาพวาดมือ จัดแสดงในโรงเรียนและวัดผลจากปริมาณแก้วพลาสติกที่ลดลงในโรงอาหาร ได้รับรางวัลชนะเลิศการประกวดสื่อรณรงค์ระดับโรงเรียน">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 4: images/project-4.jpg -->
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="งานออกแบบโปสเตอร์" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-amber-800 bg-amber-50 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-bold text-blue-950">โปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+          <p class="mt-2 text-sm text-slate-600 flex-1">ชุดโปสเตอร์ชนะเลิศระดับโรงเรียน</p>
+          <button class="detail-btn mt-4 self-start text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 rounded-lg px-4 py-2">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col" data-cat="academic" data-label="วิชาการ"
+        data-title="งานวิจัยเรื่องนิสัยการอ่านของนักเรียน ม.ปลาย"
+        data-desc="สำรวจนักเรียน 120 คนเกี่ยวกับเวลาและรูปแบบการอ่านนอกเวลาเรียน วิเคราะห์ด้วยสถิติเบื้องต้นและนำเสนอเป็นกราฟ พบว่านักเรียนที่อ่านสม่ำเสมอวันละ 20 นาทีมีคะแนนวิชาภาษาไทยสูงกว่ากลุ่มอื่น เสนอแนวทางจัดมุมอ่านหนังสือในโรงเรียน">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 5: images/project-5.jpg -->
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="งานวิจัยการอ่าน" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-blue-800 bg-blue-50 rounded-full px-3 py-1 self-start">วิชาการ</span>
+          <h3 class="mt-3 font-bold text-blue-950">งานวิจัยเรื่องนิสัยการอ่านของนักเรียน ม.ปลาย</h3>
+          <p class="mt-2 text-sm text-slate-600 flex-1">สำรวจและวิเคราะห์ข้อมูลจากนักเรียน 120 คน</p>
+          <button class="detail-btn mt-4 self-start text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 rounded-lg px-4 py-2">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm flex flex-col" data-cat="creative" data-label="กิจกรรม/สร้างสรรค์"
+        data-title="ค่ายพัฒนาโปรแกรมเมอร์รุ่นเยาว์"
+        data-desc="ทำหน้าที่หัวหน้าทีมในค่ายเขียนโปรแกรม 3 วัน ทีมของฉันสร้างเกมตอบคำถามสิ่งแวดล้อมและได้รับรางวัลทีมยอดเยี่ยม ได้เรียนรู้การแบ่งงาน การรีวิวโค้ดของเพื่อน และการนำเสนอผลงานต่อหน้าผู้ฟัง">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 6: images/project-6.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="ค่ายพัฒนาโปรแกรมเมอร์" class="aspect-video w-full object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-amber-800 bg-amber-50 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-bold text-blue-950">ค่ายพัฒนาโปรแกรมเมอร์รุ่นเยาว์</h3>
+          <p class="mt-2 text-sm text-slate-600 flex-1">หัวหน้าทีมผู้ได้รับรางวัลทีมยอดเยี่ยม</p>
+          <button class="detail-btn mt-4 self-start text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 rounded-lg px-4 py-2">ดูรายละเอียด</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Modal แสดงรายละเอียดผลงาน -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative">
+      <button id="mClose" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-2xl leading-none shadow" aria-label="ปิด">×</button>
+      <!-- รูปใน Modal: ดึงจากรูปหน้าปกของการ์ดที่กด (เปลี่ยนที่การ์ดด้านบน ไม่ต้องแก้ตรงนี้) -->
+      <img id="mImg" src="" alt="" class="aspect-video w-full object-cover rounded-t-2xl">
+      <div class="p-6">
+        <span id="mCat" class="text-xs font-medium text-blue-800 bg-blue-50 rounded-full px-3 py-1"></span>
+        <h2 id="mTitle" class="mt-3 text-2xl font-bold text-blue-950"></h2>
+        <p id="mDesc" class="mt-3 leading-8 text-slate-700"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="js/site.js"></script>
+  <script>
+    // กรองหมวดหมู่
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    function setFilter(f) {
+      cards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+      btns.forEach(b => {
+        const on = b.dataset.filter === f;
+        b.classList.toggle('bg-blue-900', on); b.classList.toggle('text-white', on); b.classList.toggle('border-blue-900', on);
+        b.classList.toggle('bg-white', !on); b.classList.toggle('text-slate-700', !on); b.classList.toggle('border-slate-300', !on);
+        b.setAttribute('aria-pressed', on);
+      });
+    }
+    btns.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
+    setFilter('all');
+
+    // Modal
+    const modal = document.getElementById('modal');
+    const closeModal = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    document.querySelectorAll('.detail-btn').forEach(btn => btn.addEventListener('click', () => {
+      const card = btn.closest('.project-card');
+      const img = card.querySelector('img');
+      document.getElementById('mImg').src = img.src.replace('w=800', 'w=1400');
+      document.getElementById('mImg').alt = img.alt;
+      document.getElementById('mCat').textContent = card.dataset.label;
+      document.getElementById('mTitle').textContent = card.dataset.title;
+      document.getElementById('mDesc').textContent = card.dataset.desc;
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+    }));
+    document.getElementById('mClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
